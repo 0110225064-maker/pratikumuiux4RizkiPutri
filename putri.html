@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Diri - Desain Baru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Mengatur font default dan elemen Iframe responsif */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0fdfa; /* Warna latar belakang hijau muda */
+        }
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* Rasio aspek 16:9 (untuk video) */
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.75rem; /* Sudut lebih membulat */
+        }
+        .iframe-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <header class="bg-emerald-600 shadow-xl p-4 sticky top-0 z-10">
+        <div class="max-w-4xl mx-auto text-white flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold tracking-wide">PUTRI's Profile 👤</h1>
+            <nav class="space-x-4 text-sm sm:text-base">
+                <a href="#biodata" class="hover:text-emerald-200 transition duration-300 font-medium">Biodata</a>
+                <a href="#deskripsi" class="hover:text-emerald-200 transition duration-300 font-medium">Deskripsi</a>
+                <a href="#multimedia" class="hover:text-emerald-200 transition duration-300 font-medium">Multimedia</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-5 lg:p-10 flex-grow w-full">
+        
+        <aside id="biodata" class="bg-white p-8 rounded-2xl shadow-2xl mb-10 border-t-8 border-emerald-500 transform hover:scale-[1.01] transition duration-300 ease-in-out">
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6">
+                <div class="shrink-0">
+                    <img 
+                        src="putri.jpg" 
+                        alt="Foto Diri Refaldi" 
+                        class="w-36 h-36 object-cover rounded-full border-4 border-emerald-500 shadow-lg"
+                        onerror="this.onerror=null;this.src='https://placehold.co/144x144/d1fae5/065f46?text=FOTO';"
+                    >
+                </div>
+                
+                <div>
+                    <h2 class="text-3xl font-bold text-emerald-900">RIZKY PUTRI </h2>
+                    <p class="text-lg text-gray-600 mb-4">Mahasiswa Teknik Informatika | NIM: 0110225064</p>
+                    
+                    <h4 class="text-xl font-semibold mb-2 border-b-2 pb-1 border-emerald-100 text-emerald-700">Informasi Kontak & Dasar</h4>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">📍</span> <strong>Alamat:</strong> Jl.KH DEWANTARA PASAR SIBUHUAN</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">📧</span> <strong>Email:</strong> RIZKY PUTRI HSB@nurulfikri.ac.id</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">📞</span> <strong>Telepon:</strong> +62 821 60615416</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">🎓</span> <strong>Prodi/Rombel:</strong> Teknik Informatika / TI09</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">🛠️</span> <strong>Keahlian:</strong> HTML, CSS, Canva</li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <section id="deskripsi" class="bg-white p-6 rounded-xl shadow-lg mb-8">
+            <h2 class="text-2xl font-bold text-emerald-800 mb-4 border-b pb-2">✏️ Deskripsi Diri</h2>
+            
+            <article class="space-y-4">
+                <p class="text-gray-700 leading-relaxed">
+                    Saya adalah seorang mahasiswa teknik informatika semester pertama yang memiliki minat besar terhadap **pengembangan web** dan **kecerdasan buatan**. Sejak awal perkuliahan, saya aktif mempelajari *frontend development* (HTML5, CSS, JavaScript, React) dan juga memiliki dasar yang kuat dalam bahasa pemrograman Python. Saya selalu mencari proyek baru untuk mengasah kemampuan teknis dan kolaborasi tim.
+                </p>
+                <p class="text-gray-800 font-semibold italic border-l-4 border-emerald-400 pl-4 py-1 bg-emerald-50/50">
+                    Pembelajar cepat, berorientasi pada detail, dan mampu bekerja secara mandiri maupun dalam tim kolaboratif untuk menghasilkan solusi teknologi yang efektif dan efisien.
+                </p>
+            </article>
+        </section>
+
+        <section id="multimedia" class="space-y-8">
+            <h2 class="text-2xl font-bold text-emerald-800 mb-4 border-b pb-2">🎬 Konten Multimedia</h2>
+
+            <article class="bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-semibold mb-3 text-emerald-700">Video Presentasi Proyek</h3>
+                <p class="text-sm text-gray-600 mb-4">
+                
+                <div class="iframe-container shadow-xl">
+    <iframe 
+        src="https://www.youtube.com/embed/9uxqWImw6L4" 
+        title="HTML Dasar Kuliah Pemrograman Web, Prodi Teknik Informatika & Sistem Informasi STT Nurul Fikri"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        allowfullscreen>
+    </iframe>
+</div>
+                </div>
+            </article>
+
+            <article class="bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-semibold mb-4 text-emerald-700">Koleksi Foto Kegiatan</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                    <figure class="relative overflow-hidden rounded-lg shadow-md group">
+                        <img src="termux.jpg" alt="Foto Proyek Termux" class="object-cover w-full h-40 transition duration-500 group-hover:scale-105">
+                        <figcaption class="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-xs p-1 text-center opacity-0 group-hover:opacity-100 transition-opacity">Proyek Python</figcaption>
+                    </figure>
+                    <figure class="relative overflow-hidden rounded-lg shadow-md group">
+                        <img src="seminar.jpg" alt="Foto Seminar" class="object-cover w-full h-40 transition duration-500 group-hover:scale-105">
+                        <figcaption class="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-xs p-1 text-center opacity-0 group-hover:opacity-100 transition-opacity">Seminar IT</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <section id="download" class="bg-emerald-50 p-6 rounded-xl shadow-inner text-center">
+                <h3 class="text-xl font-semibold mb-3 text-emerald-800">Dokumen Penting (CV/Portofolio)</h3>
+                <p class="text-gray-700 mb-4">Unduh Curriculum Vitae (CV) atau dokumen pendukung lainnya.</p>
+                <a href="#" download="CV_RefaldiRahman.pdf" class="inline-flex items-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-xl">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L10 11.586l1.293-1.293a1 1 0 111.414 1.414l-2 2a1 1 0 01-1.414 0l-2-2a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        <path fill-rule="evenodd" d="M10 1a1 1 0 011 1v9a1 1 0 11-2 0V2a1 1 0 011-1z" clip-rule="evenodd" />
+                    </svg>
+                    Unduh File CV (PDF)
+                </a>
+            </section>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white p-4 mt-12 shrink-0">
+        <div class="max-w-4xl mx-auto text-center text-sm">
+            <p>Praktikum Pemrograman Web E - Desain & Layout Baru | &copy; 2025 Refaldi Rahman</p>
+        </div>
+    </footer>
+
+</body>
+</html>
